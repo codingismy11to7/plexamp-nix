@@ -68,7 +68,7 @@ jobs:
       - name: Verify package contents
         run: |
           test -x result/bin/plexamp
-          grep -qx 'Exec=plexamp %U' result/share/applications/plexamp.desktop
+          grep -qE '^Exec=plexamp( |$)' result/share/applications/plexamp.desktop
 
   merge:
     needs: [check, build]

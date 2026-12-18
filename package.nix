@@ -55,7 +55,7 @@ appimageTools.wrapAppImage {
   extraInstallCommands = ''
     install -Dm444 ${appimageContents}/Plexamp.desktop $out/share/applications/plexamp.desktop
     substituteInPlace $out/share/applications/plexamp.desktop \
-      --replace-fail 'Exec=Plexamp' 'Exec=${pname} %U' \
+      --replace-fail 'Exec=Plexamp' 'Exec=${pname}' \
       --replace-fail 'StartupWMClass=tv.plex.plexamp' 'StartupWMClass=Plexamp'
     cp -r ${appimageContents}/usr/share/icons $out/share/
   '';
